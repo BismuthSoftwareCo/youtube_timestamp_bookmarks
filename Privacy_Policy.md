@@ -1,10 +1,8 @@
 # Privacy Policy for YouTube Timestamp Bookmarks
 
-Last Updated: March 7, 2026
-
 ## What Data We Collect
 
-This extension stores the following data **locally on your device**:
+The Youtube Timestamp Bookmarks extension (henceforth referred to as YTB) stores the following data **locally on your device**:
 
 - Video timestamps you bookmark
 - Custom notes/descriptions you add to bookmarks
@@ -12,8 +10,8 @@ This extension stores the following data **locally on your device**:
 
 ## Where Your Data is Stored
 
-- **Chrome Sync Storage:** Bookmarks and settings are stored in your Chrome sync storage and automatically sync across your devices signed into the same Google account
-- **Local Storage:** Draft notes (while typing) are stored temporarily in local storage on your device only
+- **Chrome Sync Storage:** Bookmarks and settings are stored in your Chrome sync storage and automatically sync across your devices that are signed into the same Google account
+- **Local Storage:** Draft notes (notes that are unfinished when typing) are stored temporarily in local storage on your device only
 
 **We do not transmit any data to external servers.** All data stays within Chrome's built-in storage system.
 
@@ -27,7 +25,7 @@ This extension stores the following data **locally on your device**:
 
 ## Permissions Explained
 
-This extension requests the following permissions:
+YTB requests the following permissions:
 
 - **Storage:** To save your bookmarks and settings
 - **Tabs:** To detect when you're on a YouTube video page
@@ -46,6 +44,4 @@ You can delete your data at any time by:
 - Deleting individual bookmarks using the delete button
 - Uninstalling the extension (removes all stored data)
 
-## Contact
-
-If you have questions about this privacy policy, please contact us at: [your-email@example.com]
+Thanks for checking out YTB!
